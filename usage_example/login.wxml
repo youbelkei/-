@@ -1,0 +1,17 @@
+<view class="auth-form">
+      <view class="field">
+          <input
+            data-field="username"
+            value="{{form.username}}"
+            bindinput="onInput"
+            bindfocus="onFocus"
+            bindblur="onBlur"
+          />
+          <text class="label {{focusField==='username' || form.username ? 'active' : ''}}">
+            用户名
+          </text>
+        </view>
+</view>
+
+
+
